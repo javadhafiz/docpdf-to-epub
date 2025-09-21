@@ -1,0 +1,14 @@
+body {
+  background: #f8f9fa;
+  color: #333;
+}
+h1 {
+  color: #0073e6;
+}
+.dropzone {
+  background: #fff;
+  transition: background 0.3s;
+}
+.dropzone:hover {
+  background: #f1f7ff;
+}
